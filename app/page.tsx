@@ -35,12 +35,8 @@ export default function Home() {
   }
 
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6 lg:px-8">
+    <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-8 px-4 py-10 sm:px-6 lg:px-8">
       <header className="flex flex-col gap-2">
-        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand-700">
-          <span className="inline-block h-2 w-2 rounded-full bg-brand-500" />
-          Pharma AEO Scanner
-        </div>
         <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
           Is your brand site ready for AI agents?
         </h1>
